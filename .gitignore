@@ -1,0 +1,12 @@
+# Local previews and render output
+/V4/
+*.mp4
+*.mov
+**/Renders/
+
+# Blender backups and local caches
+*.blend[0-9]*
+*.blend@
+__pycache__/
+.DS_Store
+Thumbs.db
