@@ -1,5 +1,7 @@
 # ？！群猪！？
 
+[V8 腿部阴影对比](V8/README.md) · [V8 Blender 模型](V8/Apricot_V8.blend)
+
 [V6 游戏角色 GLB](V6/Apricot_V6.glb) · [V6 蒙皮工程](V6/Apricot_V6.blend) · [V6 操作与验证](V6/README.md)
 
 ![杏桃小猪站在雏菊和草叶之间，V6 低模动态材质第 1 帧](V6/checks/Garden_001.png)
